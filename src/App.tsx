@@ -15,8 +15,8 @@ import { dataProvider } from "./providers/data";
 import Dashboard from "./pages/Dashboard";
 import { BookOpen, Home } from "lucide-react";
 import { Layout } from "./components/refine-ui/layout/layout";
-import SubjectsList from "./subjects/List";
-import SubjectsCreate from "./subjects/Create";
+import SubjectsList from "./subjects/list";
+import SubjectsCreate from "./subjects/create";
 
 function App() {
   return (
